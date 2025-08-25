@@ -1,0 +1,153 @@
+// print numbers
+#include<iostream>
+using namespace std;
+
+int main() {
+int n ;
+printf("enter n =");
+scanf("%d",&n); 
+for (int i=1;i<=n;i++){
+    
+    for(int j=1; j<=n ;j++){
+    cout<<j;
+    }
+    cout<<endl;
+}
+
+    return 0;
+}
+
+
+
+
+// print letters 
+
+#include<iostream>
+using namespace std;
+
+int main() {
+int n ;
+printf("enter n =");
+scanf("%d",&n); 
+for (int i=1;i<=n;i++){
+    char ch = 'A';
+    for(int j=1; j<=n ;j++){
+        cout<<ch;
+    ch=ch+1;
+
+    }
+    cout<<endl;
+}
+
+    return 0;
+}
+
+
+
+#include<iostream>
+using namespace std;
+
+int main() {
+int n ;
+printf("enter n =");
+scanf("%d",&n); 
+char num = 'A' ;
+for (int i=1;i<=n;i++){
+    
+    for(int j=1; j<=n ;j++){
+        cout<<num<<" ";
+        num = num +1 ;
+
+    }
+    
+    cout<<endl;
+}
+
+    return 0;
+}
+
+
+
+
+#include<iostream>
+using namespace std;
+
+int main() {
+int n ;
+printf("enter n =");
+scanf("%d",&n); 
+
+for (int i=0;i<n;i++){
+    
+    for (int k=0; k<i;k++){
+        cout<<" ";
+    }
+    for(int j=0; j<n-i ;j++){
+        cout<< i+1  ;
+    }
+
+    cout<<endl;
+}
+    return 0;
+}
+
+
+
+//WAP of nCr formula
+
+#include<iostream>
+using namespace std;
+
+int facN(int n){
+    int fac = 1;
+for (int i=1;i<=n;i++){
+fac *= i ;
+
+}
+ return fac ;   
+}
+
+int main (){
+    int n,r;
+   printf("enter n = ");
+   scanf("%d",&n);
+
+   printf("enter r = ");
+   scanf("%d",&r);
+
+ int x = facN(n);
+  int y = facN(r);
+   int z = facN(n-r);
+
+cout<< x/(y*z);
+    return 0;
+}
+
+
+
+
+
+//WAP to convert decimal to binary
+
+#include<iostream>
+using namespace std;
+
+int main(){
+int decimal=144;
+int ans =0;
+int pow=1;
+while (decimal>0)
+{
+   int  rem= decimal%2;
+   decimal=decimal/2;
+
+   
+   ans = ans + rem*pow;
+   pow=pow*10;
+
+}
+
+cout<<ans;
+    
+    return 0;
+}

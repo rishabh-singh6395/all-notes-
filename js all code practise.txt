@@ -1,0 +1,406 @@
+console.log("welcome rishabh singh");
+fullName = "rishabh singh";
+console.log(fullName);
+age=18;
+console.log(age);
+x=null;
+y=undefined;
+console.log(x);
+console.log(y);
+isFallow=false;
+console.log(isFallow);
+isFallow=true;
+console.log(isFallow);
+
+fullName=18+2;
+console.log(fullName);
+
+
+
+
+const student = 
+{
+  fullName: "rishabh singh",
+  age:18,
+  cgpa:8.0,
+  ispass:true,
+};
+
+
+student["age"]=student["age"] + 2  
+student["fullName"]="rishabh singh rajput"
+
+
+console.log(student["fullName"])
+console.log(student["age"])
+console.log(student["cgpa"])
+console.log(student["ispass"])
+
+
+
+
+// coditional statement
+let mode="light"
+let colour
+
+if(mode==="dark")
+    {
+        console.log(colour="black")
+    }
+
+else
+{
+    console.log(colour="white")
+}
+
+console.log()
+
+
+
+
+
+
+let N=8743
+
+if(N%2 === 1) {
+    console.log(N ,"is the  odd number")
+}
+
+else{
+    console.log(N," is the  even number")
+}
+
+
+for(let i=1 ; i<=5;i++ )  {
+    console.log("rishabh")
+}
+
+
+
+let marks = [3,4,5,3,2,2,2,3]
+console.log(marks.length)
+console.log(marks)
+
+
+let marks = [3,4,5,3,2,2,2,3]
+console.log(marks)
+
+console.log(marks[1])
+
+
+
+
+
+// Q- for a given array with marks of student ->[85,97,44,37,76,60] find average marks of entire class 
+
+let marks = [85,97,44,37,76,60]
+
+let sum=0
+
+for (let i=0 ; i<marks.length ;sum+i ; i++ ); 
+{
+ console.log(sum)
+}
+
+
+
+
+
+let mode="bright mode"
+
+
+if(mode==="dark mode"){
+    console.log("colour=black")
+}
+
+else{
+    console.log("colour=white")
+}
+
+
+//teranay operators
+
+let age=19
+
+age>=18 ? console.log("adult"):console.log("not adult")
+
+
+
+
+
+let sum=0
+
+for(i=1;i<=10;i++){
+    sum=sum+i
+    
+}
+console.log("sum is =" ,sum)
+
+
+
+let i=0
+while(i<5){
+   console.log("rishabh singh")
+   i++
+}
+
+
+// for of loop
+let string= "javascript"
+
+let size=0
+for(let i of string ){
+   size++
+   console.log(i)
+}
+console.log("string size=",size)
+
+
+// for in loop 
+let student={
+   name:"rishabh",
+   age :18,
+   cgpa:8.8,
+   isPass:true,
+}
+for(let i in student){
+   console.log(i,"=",student[i])
+}
+
+
+
+//lets practice
+// que-> print even no. from 0 to 100
+
+
+for(i=0;i<=100;i++ ){
+   
+if (i%2 == 0 ) {
+   console.log("num=",i)
+}
+}
+
+
+
+//lets practice
+// que-> create a game where you start any random game number .
+// ask the user to keep guessing the game number until the user enters correct value
+
+let gameNum = 5;
+let userNum = prompt("gusseing the gamme No.");
+
+while ( userNum != gameNum ) {
+  userNum = prompt("sorry you guess wrong no.,try again");
+}
+
+
+console.log("congratulation you gusseing right");
+
+
+
+let str=`rishabh \n \t \t singh `
+console.log(str)
+
+
+
+/*que-> prompt the user name . generate a user name for them
+based on the input start username with @ , followed by their name 
+and ending with the fullname lenght no. |
+*/
+let fullname=prompt("please enter your fullname without spaces" )
+let username=`@${fullname}${fullname.length}`
+console.log(fullname)
+
+console.log("congratulation your username is succesfully build in below")
+console.log(`userName = ${username}`)
+
+
+
+
+
+//que--> for given array with marks of students ->[85,97,44,37,76,60]find average marks of entire class
+
+let marks = [85,97,44,37,76,60]
+var sum=0
+for(i=0;i<marks.length;i++){                   // ye mene normal for loop se kara h
+    sum=sum+marks[i]
+}
+console.log(sum/marks.length)
+
+
+
+//que--> for given array with marks of students ->[85,97,44,37,76,60]find average marks of entire class
+
+let marks = [85,97,44,37,76,60]
+var sum=0
+for(let val of marks){                       // ye mene same que for off loop se kiya h
+    sum += val
+}
+
+console.log(`average of entire class is :${sum/marks.length}`)
+
+
+
+
+
+/* que--> for a given array with prices of 5 items -> [250,645,300,900,50]. 
+all items have 10% off on them. change the array to store final price after appling offer
+*/
+
+let items = [250,645,300,900,50]
+console.log("mrp of these items are",items)
+for(i=0;i<items.length;i++){                                   // ye mene for loop se kiya h
+    let offer = items[i]/10
+   let offerprice= items[i] - offer
+   console.log(`offer price of ${i+1} no. item is ${offerprice}`)
+}
+
+
+
+//function banane ke eg.
+
+function myFunction(){
+  console.log("rishabh")
+  console.log("singh")   
+}
+
+myFunction()
+myFunction()
+myFunction()
+myFunction()
+
+
+
+
+//function kese banate h ham yaha pe vo sikhte h
+
+function sum(x,y) {
+    console.log(x+y)
+}
+
+
+sum(3,76)
+sum(5,7)
+sum(17,62)
+
+
+// yahan pe ham return value ko kese use karte h function vo sikhte h
+function sum (x,y) {
+  s=x+y;
+  return s;
+}
+
+let val=sum(3,4)
+console.log(val)
+
+
+
+// ab kuch function banate h jese 
+
+
+//  sum function 
+function sum (a,b){
+    return a+b;
+}
+
+// multiplication function 
+function mul(a,b){
+    return a*b;
+}
+
+// powring function 
+function power(a,b){
+    return a**b
+}
+
+
+val=sum(97,32)
+console.log(val)
+
+
+val=mul(97,32)
+console.log(val)
+
+val=power(97,32)
+console.log(val)
+
+
+// sum function by arrow function 
+function sum(a,b){
+    return a+b;
+}
+
+const arrow=(a,b) => {
+    console.log(a,b);
+}
+
+
+// mul fun. by arrow fun.
+function mul(a,b){
+    return a*b;
+}
+
+const arrow= (a,b) => {
+    console.log(a*b)
+}
+
+
+/* que->  create a function using the "function" keyward that takes a string as argument
+  & returns the number of vowels in the string . */
+
+  function countVowel(str){
+    let count=0
+    for (const char of str){
+      if ( char==="a" || char==="e" || char==="i" || char==="o" || char==="u" ) 
+        count++
+    }
+    console.log(`the total no. of vowel present in this string is -`,count)
+  }
+
+
+
+
+  // creat an arrow function to perform a same task 
+
+const arrow=(str) => {
+    
+        let count=0
+        for (const char of str){
+          if ( char==="a" || char==="e" || char==="i" || char==="o" || char==="u" ) 
+            count++
+        }
+        console.log(`the total no. of vowel present in this string is -`,count)
+      }
+
+
+// FOR EACH LOOP
+
+let arr = ["delhi","pune","mumbai"]
+arr.forEach((val) => {
+   console.log(val.toUpperCase())
+})
+
+
+
+//for a given array of numbers , print the square of each value using the eachloop.
+let array=[4,6,9,67,93,45,67,23,12,24];
+array.forEach((val) => {
+    console.log(val*val)
+})
+
+
+// we are given array of marks of students. filter out of marks of student that scored 90.
+let array=[87,99,93,93,67,87,98,45,76,87,46,92,9,91]
+let newArray =array.filter(
+    (val) => {
+        return val>90
+    }
+)
+console.log(newArray)
+
+
+
+
+/* que-> take a number n as input from user . creat an array of number from 1 to n. 
+use the reduce method to calculate sum of all number in the array .
+use the reduce method to calculate product of all numbers in the array */

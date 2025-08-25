@@ -1,0 +1,995 @@
+1.# variables , datatypes , input/OUTPUT
+2.# instruction and operators
+3.# conditional statements
+4.# loop control statement
+5.# function and recursion
+6.# POINTERS
+7.# ARRAYS
+8.# strings 
+9.# structures 
+10.# file I/O
+11.# dynamic memory allocation
+
+
+
+
+
+## CHAPTER 1
+
+// RULES OF VARIABLES--
+(1)variables are case sensitive  
+(2)1st character is alphabet or (_)
+(3)no (,) or blank space 
+(4)no othernsymbols other than (_)
+
+sample code--
+#include<stdio.h>
+
+int main(){
+    int a=20
+    float b=3.5
+    char hashtag='#'
+    int age=18
+    age=24
+    return 0;
+}
+
+
+// DATA TYPES --
+(1) float
+(2)int
+(3)char
+
+// CONSTANT 
+(1)integer CONSTANT -    1,2,3,0,-7,-8
+(2)real CONSTANT -       1.0 ,3.14,-2.7
+(3)character CONSTANT -  'a','b','A','#'
+
+
+// KEYWORDS-
+auto,double,int,struc,break,else,long,switch,case,enum,register,typedef,char,extern,return,union,continue,
+,for,signed,void,do,if,static,while,default,goto,sizeof,volatile,const,float,short,unsigned
+
+
+
+
+//            #include<stdio.h>
+              int main(){
+                printf("hello world");
+                return 0 ;
+              }
+
+
+//COMMENTS-
+(1) //
+(2) /*
+      bla-bla-bla---------------------
+      --------------------------------
+    */
+
+
+//OUTPUT--
+(1) integers-
+printf("age is %d",age);
+
+(2)real numbers-
+printf("value of pi is %f",pi)
+
+(3)character-
+printf("star is look like %c",star)
+
+
+//INPUT
+scanf("%d",&age)                               // here age is a variables  //and %d is integer command 
+
+//COMPILATION
+a computer program that translets C code into machine code  
+
+
+QUE (1)- write a program to calculate area of a square . 
+ANS-
+#include<stdio.h>
+ int main(){
+  float side;
+
+
+  printf("enter a side length = " );  
+  scanf("%d",&side);
+
+ 
+  printf("area of square is : %d",side*side);
+
+    return 0;
+}
+
+
+QUE (2)- write a program to calculate area of a rectangle . 
+ANS-
+#include<stdio.h>
+int main(){
+  int a,b;
+  printf("enter a length of rectangle = ");
+  scanf("%d",&a);
+
+  printf("enter a breath of rectangle = ");  
+  scanf("%d",&b);
+
+ 
+  printf("area of rectangle is : %d",a*b);
+
+    return 0;
+}
+
+
+QUE (3)- write a program to calculate area of a circle . 
+ANS-
+
+int main#include<stdio.h> () {
+    float radius;
+
+    printf("put the value of R =");
+    scanf("%f",&radius);
+    
+    printf("the area of circle is = %f",3.14*radius*radius);
+    return 0;
+}
+
+
+## CHAPTER 2
+//INSTRUCION AND OPERATORS
+
+TYPES OF INSTRUCION
+(1)type declaration instruction
+(2)airthmetic instructions
+(3)control instructions
+
+
+
+// que (1)--> write a program to chek if a number is divisible by 2 or not
+#include<stdio.h>
+#include<math.h>
+int main() {
+    int x;
+   printf(" enter the no. here :");
+    scanf("%d",&x);
+    printf("%d", x % 2 == 0 );
+    return 0;
+}
+
+
+//que (2)-->print 1(true) or 0(false) if a number is greter than 9 and less than 100 
+#include<stdio.h>
+#include<math.h>
+int main() {
+   int x;
+   printf("enter the no.=");
+   scanf("%d",&x);
+   printf("%d \n",x>9 && x<100);
+   return 0;
+}
+
+
+
+
+
+
+// que(3) - write a program to calculate roots of any quadratic equation
+
+#include<stdio.h>
+#include<math.h>
+    int main(){
+        float a,b,c,d,r1,r2;
+         printf("put the cofficent of x2  =");
+         scanf("%f",&a );
+
+         printf("put the cofficent of x =");
+         scanf("%f",&b);
+
+         printf("put the constant value =");
+         scanf("%f",&c);
+
+         d=(b*b)-(4*a*c);
+
+    if (d==0)
+    {
+        printf("roots are equal r1=r2 %d \n",r1=r2=-b/(2*a));
+        r1 = -b/(2*a);
+        r2 = -b/(2*a);
+    }
+
+    else if (d>0)
+    {
+        printf("roots are real and different \n");
+        r1=(-b+sqrt(d))/(2*a);
+        r2=(-b-sqrt(d))/(2*a);
+        printf("roots one is %f and root two is%f",r1,r2);
+    
+    }
+
+    else if (d<0)
+    {
+      printf("roots are imaginary");
+    }
+    
+    }
+
+
+
+
+    
+// control instructions
+
+a. sequence control
+b. decision control
+c. loop control
+d. case control
+
+
+//OPERATORS
+
+(1)arithmetic operators --> + ,- ,* ,/ ,%
+(2)relational operators --> == , > ,< ,>=,<=,!=
+(3)logical operators  -->  && , || , !                ( &&--> AND ,||--> OR , !--> NOT)
+(4) bitwise operators
+(5)assignment operators  --> = , += , -= , *= , /= , %=
+(6)ternary operators -->   condition ? do something if true : doSomething if false;           // condition vala system kr skte h jo if else d=se karte h vo isse bhikr skte h
+
+
+
+// operators presidence 
+
+priority            operator
+    1                 !
+    2                *,/,%
+    3                 +,-
+    4              <,<=,>,>=
+    5                ==,!=
+    6                 &&
+    7                 ||
+    8                  =
+
+
+//  c language ke andr true ka matalb 1 hota h or false ka matlab 0
+
+
+
+## CHAPTER 3
+// conditional statements
+
+if-else
+
+if(condition 1) {
+    //do some thing if true
+}
+
+else if(condition 2){
+   //do something if 1st condition is false & 2nd condition is true 
+}
+
+else{
+    //do something if falsE
+}
+
+
+ternary
+   condition ? do something if true : doSomething if false;
+eg-
+   age >=18 ? printf("ault") : printf("not adult")
+
+
+//conditional OPERATORS
+1- switch
+
+switch(number){
+    case 1 ://do Something            
+      break;                                            
+    case 2 ://doSomething                          
+      break;                                           
+    case 3 ://doSomething             
+      break;
+    case 4 ://doSomething
+      break;
+    case 5 ://doSomething
+      break;
+    defalt : //doSomething
+}
+
+
+                       OR
+switch(expresson)
+case 'A' ://doSomething
+      break;    
+
+ case  'B'://doSomething
+      break;            
+
+ case 'C' ://doSomething
+      break;          
+
+ case 'D'://doSomething
+      break;                
+ 
+
+
+eg-
+
+#include<stdio.h>
+
+int main() {g
+int days;
+printf("enter day 1 to 7=");
+scanf("%d",&days);
+
+switch(days){
+    case 1 : printf("monday\n");
+            break;
+    case 2 : printf("tuesday\n");
+            break;
+    case 3 : printf("wednesday\n");
+            break;
+    case 4 : printf("thrusday\n");
+            break;
+    case 5 : printf("friday\n");
+            break;
+    case 6 : printf("saturday\n");
+            break;
+    case 7 : printf("sunday\n");
+            break;
+    default:printf("not a valid day");
+}
+return 0;
+}
+
+
+//switch property
+1- cases can be in any order
+2- nested switch (switch inside switch) are allowed
+
+
+
+// QUE- write a program to check if a student paased or failed.    [marks>30]-pass  [marks <30]-fail
+#include<stdio.h>
+int main(){
+    int marks;
+    printf("enter your marks(0-100)=");
+    scanf("%d",&marks);
+
+    if(marks>30 && marks<100){
+        printf("congratulation you are PASS");
+    }
+    else if (marks<=30 && marks>0){
+    printf("sorry! unfortunately you are FAIL !");
+    } 
+    else{
+        printf("wrong input enter your valid number");
+    }
+    
+return 0;
+}
+
+
+
+// QUE- write a program to check if a student paased or failed.   give a grade system on the basis of marks
+#include<stdio.h>
+int main(){
+    int marks;
+    printf("enter your marks(0-100)=");
+    scanf("%d",&marks);
+
+    if(marks>30 && marks<40){
+        printf(" you are just PASS  [your grade is - C]");
+    }
+    if(marks>40 && marks<70){
+        printf(" you are PASS and also have good score  [your grade is - B]");
+    }
+    if(marks>70 && marks<90){
+        printf(" you are PASS and also perform very excellent   [your grade is - A+]");
+    }
+    if(marks>=90 && marks<=100){
+        printf(" you are PASS and also perform very outstanding  [your grade is - A++]");
+    }
+    else if (marks<=30 && marks>0){
+    printf("sorry! unfortunately you are FAIL !   [your grade is -: F :]");
+    }
+
+    
+return 0;
+}
+
+
+
+
+// QUE- write a program to check that the latter is in upper case or is in lower case
+#include<stdio.h>
+int main(){
+    char ch;
+    printf("enter character:");
+    scanf("%c",&ch);
+
+    if(ch>='A' && ch<='Z'){
+    printf("this is uppercase latter");
+    }
+    else if(ch>='a' && ch<='z'){
+    printf("this is lowercase latter");
+    } 
+  
+return 0;
+}
+
+
+
+
+## CHAPTER 4
+//LOOPS
+types-
+1- for
+2- while
+3- dowhile
+
+
+//for loop
+
+for(initialisation ; codition ; updation){
+    //doSomething
+}
+
+
+#include<stdio.h>
+int main(){
+for(int i=1 ; i<10 ; i=i+1){
+    printf("hello rishabh\n");
+}
+    return 0;
+}
+
+
+//increment operator
+++i (pre increment operator)  
+i++ (post increment operator) 
+
+
+//decrement operator
+--i (pre decrement operator)  
+i-- (post decrement operator) 
+
+
+
+//que- write all char from a to z by loop
+#include<stdio.h>
+int main(){
+for(char i='a' ; i<='z' ; i++){
+    printf("%c \n",i );
+   
+}
+    return 0;
+}
+
+
+// infinite loop
+#include<stdio.h>
+int main(){
+for(char i='a' ; ; i++){
+    printf("%c \n",i );
+   
+}
+    return 0;
+}
+
+
+// while loop
+
+while(condition) {
+    //do some work
+}
+
+
+//que-
+#include<stdio.h>
+int main(){
+int n;
+printf("enter a number");
+scanf("%d",&n);
+int i=1;
+while(i<=n){
+    printf("%d \n",i );
+    i++;
+   
+}
+    return 0;
+}
+
+
+
+//do while loop
+do{
+    //do somework
+
+} while(condition);
+
+
+eg-
+
+#include<stdio.h>
+int main(){
+int n;
+printf("enter a number");
+scanf("%d",&n);
+int i=1;
+do {
+    printf("%d \n",i );
+    i++;
+    }while(i<=n);
+   
+
+    return 0;
+}
+
+
+
+#include<stdio.h>
+int main(){
+int n;
+printf("enter a number");
+scanf("%d",&n);
+int i=1;
+int sum=0;
+do {
+    sum=sum+i;
+    i++;
+    }while(i<=n);
+printf("%d",sum );
+   
+
+    return 0;
+}
+
+
+
+//break statement
+  exit the loop
+
+eg- 
+#include<stdio.h>
+int main(){
+for(int i=0;i<=10;i++){
+    if (i==6){
+        break;
+    }
+    printf("%d\n", i);
+}
+printf("end of code");
+    return 0;
+}
+
+
+
+//que-keep taking number as input from user until user enter an odd number
+#include<stdio.h>
+int main(){
+    
+do{
+    int i;
+    scanf("%d",&i);
+    printf("%d\n", i);
+    if ( i%2 != 0 ){
+        break;
+    }
+    printf("%d\n", i);
+}
+while(1);
+
+    return 0;
+}
+
+
+
+//que-keep taking number as input from user until user enters a number which is multiple of 7.
+#include<stdio.h>
+int main(){
+    do{
+        int i;
+        printf("enter a number =");
+   scanf("%d",&i);
+   printf("%d\n",i);
+   if (i%7==0){
+   break;
+   }
+    }while(1);
+    return 0;
+}
+
+
+//continue statement
+skip to next iteration
+
+
+
+## CHAPTER 5
+// FUNCTION AND RECURSION 
+
+
+FUNCTION
+it is a block of code that performs a perticular task
+take argument --> do work --> return result
+
+.it can be used multiple time
+.increase code reusability
+
+
+//syntax 1 
+this is a function prototype or function declaration
+
+void printHello();
+
+//syntax 2
+this is a function defination
+
+void printHello() {
+    printf("hello!")
+}
+
+//syntax 3
+this is used to calling the function
+
+int main(){
+    printHello();
+    return 0;
+}
+
+eg-
+#include<stdio.h>
+
+void printHello();
+
+int main(){
+    printHello();
+    printHello();
+    printHello();
+    printHello();
+    printHello();
+    return 0;
+}
+
+void printHello() {
+    printf("hello! rishabh \n");
+}
+
+
+//que-write a function that print NAMASTE if user is indian & BONJOUR  if user is french.
+#include<stdio.h>
+
+void NAMASTE();
+void BONJOUR();
+
+int main(){
+    char ch;
+    printf("i for indian and f for french plzzz enter (i/f)=");
+    scanf("%c",&ch);
+    if(ch== 'i'){
+       NAMASTE();
+    }
+    else{
+       BONJOUR(); 
+    }
+    return 0;
+}
+
+void NAMASTE() {
+    printf("NAMASTE (ram ram bhai sareaane)\n");
+}
+
+void BONJOUR() {
+    printf("bonjour");
+}
+
+properties of function 
+1. execution always starts from main
+2. a function gets called directly or indirectly from main 
+3.there can be multiple function in programm 
+
+TYPES OF FUNCTION
+1. library function - special function inbuilt in C eg-scanf(),printf() execution
+2. user defined - user hi banata h user hi use krta hashtag
+
+
+passing arguments
+function can take value and give some value {it take parameters and return the value}
+
+1. void printHello();
+2. void printTable(int n);
+3. int sum(int a ,int b);  
+
+
+// que- creat code for sum any 2 numbers
+
+#include<stdio.h>
+
+int sum(int a, int b);
+
+int main(){
+    int a ,b ;
+    printf("entre a=");
+    scanf("%d",&a);
+    printf("entre b=");
+    scanf("%d",&b);
+
+    printf("%d",sum(a,b));
+
+    return 0;
+}
+
+int sum(int a, int b){
+    return a + b  ;
+}
+
+
+
+argument                   v/s     parameter
+.values that are                  .values in function
+passed in                          declaration and defination
+function called
+                                  .used to recived value
+.used to send value               .formal parameter
+.actual parameter
+
+
+
+NOTE-
+.function can return one value at a time
+.changes to parameter in function don't change the values in calling function {
+
+eg-
+
+#include<stdio.h>
+
+void calculateGST(float value);
+
+int main(){
+   float value ;
+   printf("enter value of product :");
+   scanf("%f",&value);
+   calculateGST(value);
+   printf("actual value without GST is  %f:", value);
+    return 0;
+}
+
+void calculateGST(float value) {
+    value = value + 0.18*value ;
+    printf("now th price with GST is :%f \n",value);
+}
+}
+
+NOTE-
+kisi bhiu no. ka power m kuch lagane ke liye ek library functuion use krna padta h jese-
+#include<math.h>
+int n
+printf("%d",pow(n,3))           // here 3 is that no. which is in power of no. n
+
+
+
+RECURSION
+when a function call it self is called recursion 
+
+
+//que- print hello warld 5 times with help of RECURSION
+fkhj
+
+
+
+#include<stdio.h>
+
+void printHW(int count);
+
+int main(){
+    int count;
+    printf("entre how many time you want to type hello warld");
+    scanf("%d",&count);
+printHW(count);
+return 0;
+}
+
+
+void printHW(int count){
+    if(count==0){
+        return;
+    }
+    printf ("hello warld \n");
+
+    printHW( count-1);
+}
+
+//que- sum of first n naturals number by recursion
+
+#include<stdio.h>
+
+int sum(int n);
+
+int main(){
+    int n;
+
+
+    printf("entre no. which you want to sum from first natural no. = ");
+    scanf("%d",&n);
+    printf("sum is: %d",sum(n));
+
+return 0;
+}
+
+
+int sum(int n){
+    if(n==1){
+        return 1;
+    }
+    int sumNM=sum(n-1);
+    int sumN =sumNM+n;
+  
+   return sumN;
+
+   
+}
+
+
+properties of recursion-
+.anything that can be done with iteration can be done with recursion  anf vice - versa 
+.recursion can somethingwhich give the most simple solution 
+.BASE CASE is the condition which stop recursion 
+.iteration has infinite loop and recursion has STACK OVER FLOW
+
+
+
+// que- write a function which convert celcius to faranite   formula--> [f=c*(9/5) + 32]
+#include<stdio.h>
+float tempcon(float celsius);
+
+
+int main (){
+float celsius;
+printf("enter the temp in celsius which you want to convert : ");
+scanf("%f",&celsius);
+printf("answer in faranite = %f",tempcon(celsius));
+
+    return 0;
+}
+
+float tempcon(float celsius){
+   float f= celsius*(9.0/5.0) + 32;
+   return f;
+
+}
+
+## CHAPTER 6
+// POINTERS...
+variable that stores the memory address of another variables
+
+SYNTAX-
+int age = 22;
+int *ptr = &age;
+int _age = *ptr; 
+
+* --> value at address
+& --> address of
+
+
+declaration of pointers 
+1. int  *ptr
+2. char *ptr
+3. float *ptr
+
+
+Format specifier 
+printf("%p",&age);
+printf("%p",*ptr);
+printf("%p",*(&ptr));
+
+
+
+in other way we can say that 
+. age = 22  has same meaning as *ptr = 22        [  printf("%p",&age);  == printf("%p",*ptr);   ]
+. age address   &age = 6422296 has same meaning &ptr = 6422296  [   printf("%p",&age); == printf("%p",&ptr);  ]
+. [ *(&ptr) == value at age address == age == 22]
+
+
+#include<stdio.h>
+
+int main (){
+
+int age = 18 ;
+int *ptr = &age;
+printf("%d\n",age);            // = 18
+printf("%d\n",*ptr);           // = 18
+printf("%d\n",*(&age));        // = 18
+
+return 0;
+}
+
+
+
+pointer to pointer  
+variable that stores the memory address of another pointer  
+
+SYNTAX-
+int **pptr ;
+char **pptr ;
+float **pptr ;
+
+
+
+eg- float price = 100  ;       // variable price  value of 100  
+    float *ptr = &price ;      // store address of price  
+    float **pptr = &ptr ;      // store address of ptr 
+
+
+eg-                      
+#include<stdio.h>              // for pointer to pointer for getting value we use double ** to get value of variable  
+
+int main (){
+
+int i = 18 ;
+int *ptr = &i ;
+int **pptr = &ptr ;
+printf("%d\n",i );
+printf("%d\n",*ptr);
+printf("%d\n",**pptr );
+
+return 0;
+}
+
+Pointers in function call 
+1. CALL BY VALUE --> we pass  value of variable as argument 
+2. CALL BY REFERENCE --> we pass address of variable as argument
+// (pura samajne ke liye c language ke one shot pe jaake 6:00 timing pe code ko dekh le samj jayega)
+
+
+
+
+
+
+
+
+## CHAPTER 7
+//   ARRAYS  -
+collection of similar datatypes stored at continuous  memory location
+
+SYNTAX
+int marks[3];
+char name [10];
+float price [7];
+
+
+Initialization of ARRAY -
+int marks[]={12,43,65}    or   int marks [3]= {12,43,65}
+
+Pointer arithmetic -
+pointer can be increment & decrement
+
+case 1 -
+int age = 22;
+int *ptr = &age ;
+ptr++ ;          ptr = ptr+1         //for integer 4 bytes add ho jayengi age variable ke address m 
+ptr-- ;
+
+case 2 -
+float price = 100.00;
+float *ptr = &price ;
+ptr++ ;          ptr = ptr+1         //for float also 4 bytes add ho jayengi price  variable ke address m 
+ptr-- ;
+
+case 1 -
+char star = '*';
+char *ptr = &star ;
+ptr++ ;          ptr = ptr+1         //for character 1 bytes add ho jayengi star variable ke address m 
+ptr-- ;
+
+
+. we can also subtract one pointer from another 
+. we can also compare 2 pointers 
+
+
+ARRAY is pointer -
+int *ptr = &arr[0] ;
+int *ptr = arr ;
+
+traverse an ARRAY-
+
+
+ARRAY as function argument

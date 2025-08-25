@@ -1,0 +1,94 @@
+que2- binary  search ?
+
+
+
+
+
+que1- pairs in array ?
+
+import java.util.*;
+
+   class practice {
+
+   public static void pairs(int numbers[]){
+      
+
+      for(int i=0;i<numbers.length ;i++){
+
+         for(int j=i+1;j<numbers.length ;j++){
+            System.out.print("("+numbers[i]+","+numbers[j]+")");
+         }
+         System.out.println();
+      }
+   
+   }
+
+   public static void main(String args[]){
+      
+
+      int numbers[]={1,2,3,4,5,6};
+
+    pairs(numbers);
+    
+
+   }
+   }
+    
+
+
+que3-reverse an array?
+
+import java.util.*;
+
+   class practice {
+
+   
+public static void reverce(int number[]) {
+   int first=0 ,  last=number.length-1;
+   
+   while(first<last){
+     int  tem = number[last];
+     number[last]=number[first];
+     number[first]=tem;
+
+    first++;
+    last--;
+
+   }
+   
+
+}
+
+   public static void main(String args[]){
+      int number[]={2,4,6,8,10};
+
+    reverce(number);
+
+    for(int i=0;i<number.length;i++){
+      System.out.print(number[i]+" ");
+    }
+
+   }
+   }
+    
+
+reverce number by for loop?
+ 
+import java.util.*;
+   class practice {
+   public static void reverse(int numbers[]){
+      for(int first=0  , last=numbers.length-1 ; first < last ; first++, last--){
+         int temp=numbers[last];
+         numbers[last]=numbers[first];
+         numbers[first]=temp;
+      }
+   }
+   public static void main(String args[]){
+      int numbers[]={1,2,3,4,5,6};
+    reverse(numbers);
+    for(int i=0;i<numbers.length;i++){
+    System.out.print(numbers[i]+" ");
+    }
+System.out.println();
+   }
+   }

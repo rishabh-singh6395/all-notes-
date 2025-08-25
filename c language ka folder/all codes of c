@@ -1,0 +1,316 @@
+int main(){
+int age=20;
+float pi=3.14;
+char star='#';
+printf("age is %d\n",age);
+printf("value of pi is %f \n",pi);
+printf("star is look like %c \n",star);
+printf("yes it's me \n");
+    return 0;
+}
+
+
+
+//QUE (1)- write a program to calculate area of a circle . 
+//ANS-
+int main () {
+    float radius;
+
+    printf("put the value of R =");
+    scanf("%f",&radius);
+    
+    printf("the area of circle is = %f",3.14*radius);
+    return 0;
+}
+
+
+
+//QUE (2)- write a program to calculate area of a circle . 
+//ANS-
+int main () {
+    float radius;
+
+    printf("put the value of R =");
+    scanf("%f",&radius);
+    
+    printf("the area of circle is = %f",3.14*radius*radius);
+    return 0;
+}
+
+// que(3) - write a program to calculate roots of any quadratic equation
+#include<stdio.h>
+#include<math.h>
+    int main(){
+        float a,b,c,d,r1,r2;
+         printf("put the cofficent of x2  =");
+         scanf("%f",&a );
+
+         printf("put the cofficent of x =");
+         scanf("%f",&b);
+
+         printf("put the constant value =");
+         scanf("%f",&c);
+
+         d=(b*b)-(4*a*c);
+    if (d==0)
+    {
+        printf("roots are equal","r1=r2 =",r1);
+        r1 = -b/(2*a);
+        r2 = -b/(2*a);
+    }
+
+    else if (d>0)
+    {
+        printf("roots are real and different \n");
+        r1=(-b+sqrt(d))/(2*a);
+        r2=(-b-sqrt(d))/(2*a);
+        printf("roots one is %f and root two is%f",r1,r2);
+    
+    }
+
+    else if (d<0)
+    {
+      printf("roots are imaginary");
+    }
+    }
+
+
+
+
+
+
+    // que --> write a program to chek if a number is divisible by 2 or not
+#include<stdio.h>
+#include<math.h>
+int main() {
+    int x;
+   printf(" enter the no. here :");
+    scanf("%d",&x);
+    printf("%d", x % 2 == 0 );
+    return 0;
+}
+
+
+
+//que -->print 1(true) or 0(false) if a number is greter than 9 and less than 100 
+#include<stdio.h>
+#include<math.h>
+int main() {
+   int x;
+   printf("enter the no.=");
+   scanf("%d",&x);
+   printf("%d \n",x>9 && x<100);
+   return 0;
+}
+
+
+
+#include<stdio.h>
+
+int main() {
+int days;
+printf("enter day 1-7=");
+scanf("%d",&days);
+
+switch(days){
+    case 1 : printf("monday\n");
+            break;
+    case 2 : printf("tuesday\n");
+            break;
+    case 3 : printf("wednesday\n");
+            break;
+    case 4 : printf("thrusday\n");
+            break;
+    case 5 : printf("friday\n");
+            break;
+    case 6 : printf("satday\n");
+            break;
+    case 7 : printf("sunday\n");
+            break;
+    default:printf("not a valid day");
+}
+return 0;
+}
+
+
+
+// QUE- write a program to check if a student paased or failed.    [marks>30]-pass  [marks <30]-fail
+#include<stdio.h>
+int main(){
+    int marks;
+    printf("enter your marks(0-100)=");
+    scanf("%d",&marks);
+
+    if(marks>30 && marks<100){
+        printf("congratulation you are PASS");
+    }
+    else if (marks<=30 && marks>0){
+    printf("sorry! unfortunately you are FAIL !");
+    }
+    else{
+        printf("wrong input enter your valid number");
+    }
+    
+return 0;
+}
+
+
+
+// QUE- write a program to check if a student paased or failed.   give a grade system on the basis of marks
+#include<stdio.h>
+int main(){
+    int marks;
+    printf("enter your marks(0-100)=");
+    scanf("%d",&marks);
+
+    if(marks>30 && marks<40){
+        printf(" you are just PASS  [your grade is - C]");
+    }
+    if(marks>40 && marks<70){
+        printf(" you are PASS and also have good score  [your grade is - B]");
+    }
+    if(marks>70 && marks<90){
+        printf(" you are PASS and also perform very excellent   [your grade is - A+]");
+    }
+    if(marks>=90 && marks<=100){
+        printf(" you are PASS and also perform very outstanding  [your grade is - A++]");
+    }
+    else if (marks<=30 && marks>0){
+    printf("sorry! unfortunately you are FAIL !   [your grade is -: F :]");
+    }
+
+    
+return 0;
+}
+
+
+
+// QUE- write a program to check that the latter is in upper case or is in lower case
+#include<stdio.h>
+int main(){
+    char ch;
+    printf("enter character:");
+    scanf("%c",&ch);
+
+    if(ch>='A' && ch<='Z'){
+    printf("this is uppercase latter");
+    }
+    else if(ch>='a' && ch<='z'){
+    printf("this is lowercase latter");
+    } 
+  
+return 0;
+}
+
+
+
+
+
+#include<stdio.h>
+
+void printHello();
+
+int main(){
+    printHello();
+    printHello();
+    printHello();
+    printHello();
+    printHello();
+    return 0;
+}
+
+void printHello() {
+    printf("hello! rishabh \n");
+}
+
+
+//que-write a function that print NAMASTE if user is indian & BONJOUR  if user is french.
+#include<stdio.h>
+
+void NAMASTE();
+void BONJOUR();
+
+int main(){
+    char ch;
+    printf("i for indian and f for french plzzz enter (i/f)=");
+    scanf("%c",&ch);
+    if(ch== 'i'){
+       NAMASTE();
+    }
+    else{
+       BONJOUR(); 
+    }
+    return 0;
+}
+
+void NAMASTE() {
+    printf("NAMASTE (ram ram bhai sareaane)\n");
+}
+
+void BONJOUR() {
+    printf("bonjour");
+}
+
+
+// que- creat code for sum any 2 numbers
+
+#include<stdio.h>
+
+int sum(int a, int b);
+
+int main(){
+    int a ,b ;
+    printf("entre a=");
+    scanf("%d",&a);
+    printf("entre b=");
+    scanf("%d",&b);
+
+    printf("%d",sum(a,b));
+
+    return 0;
+}
+
+int sum(int a, int b){
+    return a + b  ;
+}
+
+
+// note ko smjhane vala eg.
+
+#include<stdio.h>
+
+void calculateGST(float value);
+
+int main(){
+   float value ;
+   printf("enter value of product :");
+   scanf("%f",&value);
+   calculateGST(value);
+   printf("actual value without GST is  %f:", value);
+    return 0;
+}
+
+void calculateGST(float value) {
+    value = value + 0.18*value ;
+    printf("now th price with GST is :%f \n",value);
+}
+
+// que- write a function which convert celcius to faranite   formula--> [f=c*(9/5) + 32]
+#include<stdio.h>
+float tempcon(float celsius);
+
+
+int main (){
+float celsius;
+printf("enter the temp in celsius which you want to convert : ");
+scanf("%f",&celsius);
+printf("answer in faranite = %f",tempcon(celsius));
+
+    return 0;
+}
+
+float tempcon(float celsius){
+   float f= celsius*(9.0/5.0) + 32;
+   return f;
+
+}
